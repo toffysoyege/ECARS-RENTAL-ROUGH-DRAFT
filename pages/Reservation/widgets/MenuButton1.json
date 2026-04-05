@@ -1,0 +1,92 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 12,
+  "boxShadow": "none",
+  "dynamicBindingPathList": [
+    {
+      "key": "menuColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "menuItems.menuItem3.onClick"
+    },
+    {
+      "key": "menuItems.menuItem2.onClick"
+    },
+    {
+      "key": "menuItems.menuItemtthvu5o12f.onClick"
+    },
+    {
+      "key": "menuItems.menuItem6y22vqfdih.onClick"
+    }
+  ],
+  "isCompact": false,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "rsjpocz5tn",
+  "label": "Menu",
+  "leftColumn": 49,
+  "menuColor": "{{appsmith.theme.colors.primaryColor}}",
+  "menuItems": {
+    "menuItem2": {
+      "id": "menuItem2",
+      "index": 2,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Maintenance Schedule ",
+      "onClick": "{{navigateTo('Maintenance Schedule', {}, 'SAME_WINDOW');}}",
+      "widgetId": ""
+    },
+    "menuItem3": {
+      "id": "menuItem3",
+      "index": 1,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Physical Inventory",
+      "onClick": "{{navigateTo('Physical Inventory', {}, 'SAME_WINDOW');}}",
+      "widgetId": ""
+    },
+    "menuItem6y22vqfdih": {
+      "id": "menuItem6y22vqfdih",
+      "index": 3,
+      "isDisabled": false,
+      "isVisible": false,
+      "label": "Connect Vehicle to customer",
+      "onClick": "{{navigateTo('CONNECT VEHICLE WITH CUSTOMER', {}, 'SAME_WINDOW');}}",
+      "widgetId": "2dfsw5730w"
+    },
+    "menuItemtthvu5o12f": {
+      "id": "menuItemtthvu5o12f",
+      "index": 0,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "New Reservation ",
+      "onClick": "{{navigateTo('New Reservation', {}, 'SAME_WINDOW');}}",
+      "widgetId": "ighvm2wgso"
+    }
+  },
+  "menuItemsSource": "STATIC",
+  "menuVariant": "PRIMARY",
+  "mobileBottomRow": 12,
+  "mobileLeftColumn": 49,
+  "mobileRightColumn": 64,
+  "mobileTopRow": 8,
+  "needsErrorInfo": false,
+  "parentColumnSpace": 25.5625,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "renderMode": "CANVAS",
+  "rightColumn": 64,
+  "topRow": 8,
+  "type": "MENU_BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "3o6v4paixu",
+  "widgetName": "MenuButton1"
+}

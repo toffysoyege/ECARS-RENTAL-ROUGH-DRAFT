@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "696bf6722547dd4ed574ec43_7035d9fc-d9f6-4b5d-8783-7419e493232a",
+  "id": "New Reservation_res",
+  "unpublishedCollection": {
+    "name": "res",
+    "pageId": "New Reservation",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "data",
+        "value": "[{\n  \"Pickup_Time\": \"2026-02-16T08:30:00\",\n  \"Check_In\": \"Pending\",\n  \"Name\": \"Marcus Thorne\",\n  \"Phone\": \"555-010-2492\",\n  \"Email\": \"m.thorne@example.com\",\n  \"Comment\": \"CUSTOMER PAY\",\n  \"Car_Class\": \"Full Size SUV\",\n  \"Car_Preference\": \"Chevy Tahoe\",\n  \"Rental_Type\": \"Insurance\"\n}, {\n  \"Pickup_Time\": \"2026-02-16T10:15:00\",\n  \"Check_In\": \"Completed\",\n  \"Name\": \"Sarah Jenkins\",\n  \"Phone\": \"555-034-8810\",\n  \"Email\": \"sjenks88@outlook.com\",\n  \"Comment\": \"CARP\",\n  \"Car_Class\": \"Economy\",\n  \"Car_Preference\": \"Toyota Corolla\",\n  \"Rental_Type\": \"Retail\"\n}, {\n  \"Pickup_Time\": \"2026-02-16T11:45:00\",\n  \"Check_In\": \"In Progress\",\n  \"Name\": \"Robert Chen\",\n  \"Phone\": \"555-012-7734\",\n  \"Email\": \"rchen.tech@gmail.com\",\n  \"Comment\": \"LVM\",\n  \"Car_Class\": \"Luxury\",\n  \"Car_Preference\": \"BMW 5 Series\",\n  \"Rental_Type\": \"Corporate\"\n}, {\n  \"Pickup_Time\": \"2026-02-17T09:00:00\",\n  \"Check_In\": \"Pending\",\n  \"Name\": \"Elena Rodriguez\",\n  \"Phone\": \"555-098-1122\",\n  \"Email\": \"elena.rod@example.net\",\n  \"Comment\": \"CUSTOMER PAY\",\n  \"Car_Class\": \"Compact\",\n  \"Car_Preference\": \"Nissan Versa\",\n  \"Rental_Type\": \"Retail\"\n}, {\n  \"Pickup_Time\": \"2026-02-17T13:30:00\",\n  \"Check_In\": \"Pending\",\n  \"Name\": \"David Smith\",\n  \"Phone\": \"555-044-5566\",\n  \"Email\": \"dsmith_builder@yahoo.com\",\n  \"Comment\": \"CARP\",\n  \"Car_Class\": \"Pickup Truck\",\n  \"Car_Preference\": \"Ford F-150\",\n  \"Rental_Type\": \"Service Loaner\"\n}, {\n  \"Pickup_Time\": \"2026-02-18T08:00:00\",\n  \"Check_In\": \"Completed\",\n  \"Name\": \"Linda Wu\",\n  \"Phone\": \"555-077-3344\",\n  \"Email\": \"lwu.design@example.com\",\n  \"Comment\": \"LVM\",\n  \"Car_Class\": \"Midsize\",\n  \"Car_Preference\": \"Hyundai Elantra\",\n  \"Rental_Type\": \"Insurance\"\n}, {\n  \"Pickup_Time\": \"2026-02-18T15:00:00\",\n  \"Check_In\": \"Pending\",\n  \"Name\": \"Kevin O'Brian\",\n  \"Phone\": \"555-011-9988\",\n  \"Email\": \"kobrian@service.com\",\n  \"Comment\": \"CUSTOMER PAY\",\n  \"Car_Class\": \"Standard SUV\",\n  \"Car_Preference\": \"Jeep Grand Cherokee\",\n  \"Rental_Type\": \"Corporate\"\n}, {\n  \"Pickup_Time\": \"2026-02-19T10:00:00\",\n  \"Check_In\": \"Pending\",\n  \"Name\": \"Amanda Glyn\",\n  \"Phone\": \"555-066-2211\",\n  \"Email\": \"aglyn_trips@outlook.com\",\n  \"Comment\": \"CARP\",\n  \"Car_Class\": \"Minivan\",\n  \"Car_Preference\": \"Chrysler Pacifica\",\n  \"Rental_Type\": \"Retail\"\n}]"
+      }
+    ]
+  }
+}

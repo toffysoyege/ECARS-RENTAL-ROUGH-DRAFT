@@ -1,0 +1,1 @@
+GET https://c605290d-ea36-4eec-a38f-6fa9b45e4526.mock.pstmn.io/vehicles

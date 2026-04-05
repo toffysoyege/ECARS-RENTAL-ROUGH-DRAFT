@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "696bf6722547dd4ed574ec43_2d235882-08fb-41bd-8918-962d5428f995",
+  "id": "Reservation_utils",
+  "unpublishedCollection": {
+    "name": "utils",
+    "pageId": "Reservation",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "data",
+        "value": "[{\n  \"Pickup_Time\": \"2026-03-01T08:30:00\",\n  \"Check_In\": \"Pending\",\n  \"Name\": \"Marcus Thorne\",\n  \"Phone\": \"555-010-2492\",\n  \"Email\": \"m.thorne@example.com\",\n  \"Comment\": \"CUSTOMER PAY\",\n  \"Car_Class\": \"Full Size SUV\",\n  \"Car_Preference\": \"Chevy Tahoe\",\n  \"Rental_Type\": \"Insurance\"\n}, {\n  \"Pickup_Time\": \"2026-03-01T10:15:00\",\n  \"Check_In\": \"Completed\",\n  \"Name\": \"Sarah Jenkins\",\n  \"Phone\": \"555-034-8810\",\n  \"Email\": \"sjenks88@outlook.com\",\n  \"Comment\": \"CARP\",\n  \"Car_Class\": \"Economy\",\n  \"Car_Preference\": \"Toyota Corolla\",\n  \"Rental_Type\": \"Retail\"\n}, {\n  \"Pickup_Time\": \"2026-03-02T11:45:00\",\n  \"Check_In\": \"In Progress\",\n  \"Name\": \"Robert Chen\",\n  \"Phone\": \"555-012-7734\",\n  \"Email\": \"rchen.tech@gmail.com\",\n  \"Comment\": \"LVM\",\n  \"Car_Class\": \"Luxury\",\n  \"Car_Preference\": \"BMW 5 Series\",\n  \"Rental_Type\": \"Corporate\"\n}]"
+      }
+    ]
+  }
+}

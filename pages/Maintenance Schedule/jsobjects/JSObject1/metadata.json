@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "696bf6722547dd4ed574ec43_14cc92ed-93a9-48b1-85ca-1833018e90f9",
+  "id": "Maintenance Schedule_JSObject1",
+  "unpublishedCollection": {
+    "name": "JSObject1",
+    "pageId": "Maintenance Schedule",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      }
+    ]
+  }
+}
